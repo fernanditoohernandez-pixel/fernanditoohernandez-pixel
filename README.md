@@ -4,7 +4,7 @@ Data Scientist con formación en Ingeniería Mecatrónica y experiencia en Suppl
 - 🔭 Proyectos destacados: **Predicción de Churn en Telecomunicaciones** (CatBoost, AUC-ROC 0.8508, Recall 0.8201) y **App Web de Vehículos Usados** desplegada en Render.
 - 🌱 Profundizando en pipelines de ML, despliegue de aplicaciones y analítica aplicada a inventarios y costos.
 - 📫 Contacto: `fernando_hdzqt@outlook.com` · Guadalajara, México.
-- 🔗 Enlaces: [GitHub](https://github.com/fernanditoohernandez-pixel) · [App en Render](https://vehicles-project-ecw5.onrender.com)
+- 🔗 Enlaces: [GitHub](https://github.com/fernanditoohernandez-pixel) · [App en Render](https://github.com/fernanditoohernandez-pixel)
 
 ---
 
